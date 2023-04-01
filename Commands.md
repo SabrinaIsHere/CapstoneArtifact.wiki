@@ -2,3 +2,4 @@ This page will cover the commands available by default on a fresh instance of th
 
 * **[Filesystem Commands](https://github.com/SabrinaIsHere/CapstoneArtifact/wiki/Filesystem-Commands)**
 * **[Network Commands](https://github.com/SabrinaIsHere/CapstoneArtifact/wiki/Network-Commands)**
+* **[Terminal Commands](https://github.com/SabrinaIsHere/CapstoneArtifact/wiki/Terminal-Commands)**
